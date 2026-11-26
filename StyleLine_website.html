@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eee7dc">
+<title>StyleLine — женская одежда</title>
+<style>
+:root{--bg:#f7f4ef;--cream:#eee7dc;--ink:#29251f;--muted:#82796e;--accent:#9a8067;--line:#e4ddd2;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+button,a{font:inherit}a{color:inherit;text-decoration:none}.topbar{background:#29251f;color:#fff;text-align:center;padding:9px 12px;font-size:11px;letter-spacing:1.6px}
+header{position:sticky;top:0;z-index:5;background:rgba(247,244,239,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-family:Georgia,serif;font-size:27px;letter-spacing:3px;font-weight:bold}.logo span{display:block;font:9px Arial;letter-spacing:3px;text-align:center;margin-top:3px;color:var(--muted)}
+.links{display:flex;gap:25px;font-size:13px;color:#514a42}.nav-actions{display:flex;align-items:center;gap:12px}
+.iconbtn{border:1px solid var(--line);background:transparent;border-radius:50px;padding:10px 14px;cursor:pointer;font-size:13px}
+.hero{max-width:1180px;margin:26px auto 65px;padding:0 22px}.hero-inner{min-height:490px;border-radius:5px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:var(--cream)}
+.hero-copy{padding:clamp(35px,7vw,85px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{font-size:10px;letter-spacing:2.5px;color:var(--accent);font-weight:bold}
+h1{font:clamp(42px,6vw,72px)/1.02 Georgia,serif;font-weight:normal;margin:20px 0}
+.hero p{max-width:360px;color:#6d6257;line-height:1.8;font-size:14px}
+.primary{display:inline-block;background:var(--ink);color:white;border:0;padding:15px 25px;margin-top:18px;letter-spacing:1px;font-size:11px;text-transform:uppercase;cursor:pointer}
+.hero-photo{background:linear-gradient(0deg,rgba(35,29,24,.08),rgba(35,29,24,.02)),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85') center/cover;min-height:350px}
+.section{max-width:1180px;margin:0 auto 75px;padding:0 22px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:25px;gap:15px}
+h2{font:normal clamp(30px,4vw,43px) Georgia,serif;margin:8px 0 0}.sub{font-size:13px;color:var(--muted);line-height:1.6}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid var(--line);background:transparent;padding:9px 15px;border-radius:30px;font-size:12px;cursor:pointer}.filter.active{background:var(--ink);color:white;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{min-width:0}.product-img{position:relative;background:var(--cream);aspect-ratio:3/4;overflow:hidden}.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.product:hover img{transform:scale(1.04)}
+.tag{position:absolute;top:12px;left:12px;background:#f7f4ef;padding:7px 9px;font-size:9px;letter-spacing:1px}.add{position:absolute;bottom:12px;left:12px;right:12px;background:rgba(255,255,255,.94);border:0;padding:12px;cursor:pointer;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.product-info{padding:12px 2px}.product-name{font:18px Georgia,serif}.product-meta{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:12px;color:var(--muted)}.price{color:var(--ink);font-weight:bold}
+.about{background:#eee7dc;padding:55px 22px;text-align:center}.about-inner{max-width:650px;margin:auto}.about h2{margin-bottom:18px}.about p{color:#6d6257;font-size:14px;line-height:1.9}
+.features{max-width:1180px;margin:45px auto 75px;padding:0 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}.feature{padding:24px 15px;border:1px solid var(--line)}.feature b{font:20px Georgia,serif}.feature p{font-size:12px;color:var(--muted);line-height:1.6}
+footer{background:#29251f;color:#f7f4ef;padding:45px 22px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer-logo{font:28px Georgia,serif;letter-spacing:3px}.footer-small{font-size:12px;color:#c6bbae;line-height:1.8}
+.cart-panel{position:fixed;z-index:20;right:0;top:0;height:100%;width:min(420px,100%);background:var(--bg);box-shadow:-10px 0 35px #0002;padding:24px;transform:translateX(105%);transition:.3s;display:flex;flex-direction:column}.cart-panel.open{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.cart-head h3{font:27px Georgia,serif;margin:0}.close{border:0;background:none;font-size:25px;cursor:pointer}.cart-items{overflow:auto;flex:1;padding:15px 0}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.qty{display:flex;gap:9px;align-items:center;margin-top:7px}.qty button{border:1px solid var(--line);background:white;width:25px;height:25px;cursor:pointer}.cart-bottom{border-top:1px solid var(--line);padding-top:16px}.total{display:flex;justify-content:space-between;font-weight:bold;margin-bottom:10px}.checkout{width:100%;margin:0}.note{font-size:11px;color:var(--muted);line-height:1.6;margin-top:10px}.overlay{display:none;position:fixed;inset:0;background:#0006;z-index:15}.overlay.show{display:block}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#29251f;color:white;padding:12px 18px;font-size:12px;z-index:30;opacity:0;pointer-events:none;transition:.25s}.toast.show{opacity:1}
+@media(max-width:800px){.links{display:none}.hero-inner{grid-template-columns:1fr}.hero-photo{min-height:330px;grid-row:1}.hero-copy{padding:35px 28px}.grid{grid-template-columns:repeat(2,1fr);gap:14px}.features{grid-template-columns:1fr;gap:10px}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:390px){.nav{padding:13px}.logo{font-size:23px}.iconbtn{padding:9px 11px}.hero,.section{padding-left:14px;padding-right:14px}.grid{gap:10px}.product-name{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="topbar">БЕСПЛАТНАЯ ДОСТАВКА ПРИ ЗАКАЗЕ ОТ 30 000 ₸</div>
+<header><nav class="nav">
+<a class="logo" href="#">STYLELINE<span>YOUR STYLE. YOUR STORY.</span></a>
+<div class="links"><a href="#catalog">Каталог</a><a href="#about">О нас</a><a href="#contacts">Контакты</a></div>
+<div class="nav-actions"><button class="iconbtn" onclick="openCart()">Корзина <span id="cart-count">0</span></button></div>
+</nav></header>
+<main>
+<section class="hero"><div class="hero-inner">
+<div class="hero-copy"><div class="eyebrow">NEW SEASON · 2026</div><h1>Стиль начинается<br>с тебя.</h1><p>Одежда, в которой комфорт встречается с эстетикой. Собирай образы, отражающие именно тебя.</p><a class="primary" href="#catalog">Смотреть коллекцию</a></div>
+<div class="hero-photo" role="img" aria-label="Женская fashion-съёмка"></div>
+</div></section>
+<section class="section" id="catalog">
+<div class="section-head"><div><div class="eyebrow">STYLELINE COLLECTION</div><h2>Найди свой образ</h2></div><div class="sub">Выбирай вещи на каждый день<br>и для особенных моментов.</div></div>
+<div class="filters"><button class="filter active" data-filter="all">Все товары</button><button class="filter" data-filter="tops">Топы</button><button class="filter" data-filter="bottoms">Брюки и юбки</button><button class="filter" data-filter="dresses">Платья</button><button class="filter" data-filter="outer">Верхняя одежда</button></div>
+<div class="grid" id="products"></div>
+</section>
+<section class="about" id="about"><div class="about-inner"><div class="eyebrow">ABOUT STYLELINE</div><h2>Меньше лишнего.<br>Больше твоего.</h2><p>StyleLine — магазин женской одежды для тех, кто любит сочетать комфорт, простоту и индивидуальность. Мы верим, что стиль — это не правила, а способ выразить себя.</p></div></section>
+<section class="features"><div class="feature"><b>Твой стиль</b><p>Актуальные модели и универсальные сочетания.</p></div><div class="feature"><b>Удобный заказ</b><p>Добавляй понравившиеся товары в корзину.</p></div><div class="feature"><b>На связи</b><p>Мы поможем с выбором и ответим на вопросы.</p></div></section>
+</main>
+<footer id="contacts"><div class="footer-inner"><div><div class="footer-logo">STYLELINE</div><p class="footer-small">YOUR STYLE. YOUR STORY.</p></div><div><b>Контакты</b><p class="footer-small">Instagram: добавь свой аккаунт<br>Telegram: @StyleLineShopBot<br>Казахстан</p><a class="primary" href="https://t.me/StyleLineShopBot" target="_blank" rel="noopener">Написать в Telegram</a></div><div class="footer-small">© 2026 StyleLine<br>Все права защищены</div></div></footer>
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="cart-panel" id="cart"><div class="cart-head"><h3>Твоя корзина</h3><button class="close" onclick="closeCart()">×</button></div><div class="cart-items" id="cart-items"></div><div class="cart-bottom"><div class="total"><span>Итого</span><span id="total">0 ₸</span></div><button class="primary checkout" onclick="checkout()">Оформить заказ в Telegram</button><div class="note">Это демонстрационная версия магазина. Заказ отправится в Telegram после того, как ты скопируешь текст и отправишь его менеджеру. Онлайн-оплата и доставка пока не подключены.</div></div></aside>
+<div class="toast" id="toast">Добавлено в корзину</div>
+<script>
+const products=[
+{id:1,name:"Базовая футболка",price:8500,cat:"tops",tag:"BASIC",img:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"},
+{id:2,name:"Рубашка Soft",price:14500,cat:"tops",tag:"NEW",img:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=700&q=80"},
+{id:3,name:"Брюки Classic",price:18900,cat:"bottoms",tag:"BESTSELLER",img:"https://images.unsplash.com/photo-1506629905607-d9a3f3c4d1f2?auto=format&fit=crop&w=700&q=80"},
+{id:4,name:"Юбка Minimal",price:13900,cat:"bottoms",tag:"NEW",img:"https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=700&q=80"},
+{id:5,name:"Платье Everyday",price:21900,cat:"dresses",tag:"FAVORITE",img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=80"},
+{id:6,name:"Платье Elegant",price:25900,cat:"dresses",tag:"NEW",img:"https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=700&q=80"},
+{id:7,name:"Жакет Beige",price:27900,cat:"outer",tag:"LIMITED",img:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80"},
+{id:8,name:"Кардиган Cozy",price:19900,cat:"outer",tag:"SOFT",img:"https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=700&q=80"}
+];
+let cart={};
+const fmt=n=>n.toLocaleString("ru-RU")+" ₸";
+function renderProducts(filter="all"){
+ document.getElementById("products").innerHTML=products.filter(p=>filter==="all"||p.cat===filter).map(p=>`<article class="product"><div class="product-img"><img src="${p.img}" alt="${p.name}" loading="lazy"><span class="tag">${p.tag}</span><button class="add" onclick="addToCart(${p.id})">+ Добавить в корзину</button></div><div class="product-info"><div class="product-name">${p.name}</div><div class="product-meta"><span>Размеры уточняйте</span><span class="price">${fmt(p.price)}</span></div></div></article>`).join("");
+}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderProducts(b.dataset.filter)}));
+function addToCart(id){cart[id]=(cart[id]||0)+1;renderCart();const t=document.getElementById("toast");t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1300)}
+function renderCart(){let count=Object.values(cart).reduce((a,b)=>a+b,0),total=0;document.getElementById("cart-count").textContent=count;let rows=Object.entries(cart).filter(([id,q])=>q>0).map(([id,q])=>{let p=products.find(x=>x.id==id);total+=p.price*q;return `<div class="cart-row"><div><b>${p.name}</b><div class="sub">${fmt(p.price)}</div><div class="qty"><button onclick="changeQty(${id},-1)">−</button>${q}<button onclick="changeQty(${id},1)">+</button></div></div><b>${fmt(p.price*q)}</b></div>`}).join("");document.getElementById("cart-items").innerHTML=rows||'<p class="sub">Корзина пока пуста. Выбери понравившиеся вещи в каталоге.</p>';document.getElementById("total").textContent=fmt(total)}
+function changeQty(id,d){cart[id]=Math.max(0,(cart[id]||0)+d);if(!cart[id])delete cart[id];renderCart()}
+function openCart(){document.getElementById("cart").classList.add("open");document.getElementById("overlay").classList.add("show")}
+function closeCart(){document.getElementById("cart").classList.remove("open");document.getElementById("overlay").classList.remove("show")}
+function checkout(){let items=Object.entries(cart).filter(([id,q])=>q>0);if(!items.length){alert("Сначала добавь товары в корзину.");return}let total=0;let lines=items.map(([id,q])=>{let p=products.find(x=>x.id==id);total+=p.price*q;return `${p.name} — ${q} шт. — ${fmt(p.price*q)}`});let msg="Здравствуйте! Хочу оформить заказ в StyleLine:\n"+lines.join("\n")+"\nИтого: "+fmt(total)+"\n\nПодскажите, пожалуйста, как оформить доставку и оплату.";let url="https://t.me/StyleLineShopBot";if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msg).then(()=>{alert("Текст заказа скопирован. Сейчас откроется Telegram — вставь сообщение в чат с ботом.");window.open(url,"_blank")}).catch(()=>{prompt("Скопируй текст заказа и отправь его в Telegram:",msg);window.open(url,"_blank")})}else{prompt("Скопируй текст заказа и отправь его в Telegram:",msg);window.open(url,"_blank")}}
+renderProducts();renderCart();
+</script>
+</body></html>
